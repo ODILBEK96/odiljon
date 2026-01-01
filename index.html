@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Shaxsiy Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login">
+    <h2>Parolni kiriting</h2>
+    <input type="password" id="password" placeholder="Parol">
+    <button onclick="checkPassword()">Kirish</button>
+</div>
+
+<div id="content" style="display:none">
+
+<header>
+    <img src="photo.jpg" alt="Profil rasmi">
+    <h1 id="name">Ism Familiya</h1>
+    <p id="job">Hozirgi ish joyi / Lavozimi</p>
+
+    <div class="lang">
+        <button onclick="setLang('uz')">UZ</button>
+        <button onclick="setLang('ru')">RU</button>
+        <button onclick="setLang('en')">EN</button>
+    </div>
+</header>
+
+<section>
+    <h2 id="edu">Ta'lim</h2>
+    <ul>
+        <li>Maktab: __________</li>
+        <li>Kollej/Litsey: __________</li>
+        <li>Universitet: __________</li>
+    </ul>
+</section>
+
+<section>
+    <h2 id="skills">Ish malakasi</h2>
+    <ul>
+        <li>Kasb / Mutaxassislik</li>
+        <li>Ko‘nikmalar</li>
+        <li>Ish tajribasi</li>
+    </ul>
+</section>
+
+<section>
+    <h2 id="family">Oila haqida</h2>
+    <p>
+        Otasi: __________ <br>
+        Onasi: __________ <br>
+        Yaqin qarindoshlar haqida qisqacha.
+    </p>
+</section>
+
+<section class="download">
+    <a href="resume.pdf" download>📄 PDF rezumeni yuklab olish</a>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
